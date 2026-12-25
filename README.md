@@ -29,7 +29,11 @@ Abaikan file "Source code (zip)" dan "Source code (tar.gz)", itu bukan aplikasi.
 ## 🔄 Update ke versi baru
 
 LapStok ngasih tahu sendiri kalau ada versi baru, atau buka **Opsi → Cek Pembaruan**.
-Pasang file baru **menimpa** versi lama. Jangan hapus aplikasi lama dulu, biar data tetap aman.
+
+- **Sudah pakai 1.74.0 ke atas:** tekan **Update**. File-nya diunduh dan dipasang langsung dari aplikasi. Pertama kali, Android minta izin **Izinkan dari sumber ini** buat LapStok, cukup sekali.
+- **Masih versi sebelumnya:** unduh file baru dari link di atas, lalu pasang.
+
+Dua-duanya **menimpa** versi lama. Jangan hapus aplikasi yang lama, biar data tetap aman.
 
 Kalau muncul *"Aplikasi tidak terinstal"* atau *"paket bentrok"*, berarti file-nya bukan dari halaman ini. Unduh ulang dari link di atas.
 
